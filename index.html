@@ -16,148 +16,683 @@
         <a class="brand-icon" href="#inicio" aria-label="Voltar ao início">
             <img src="assets/img/loopelas-infinito.png" alt="Símbolo LoopElas">
         </a>
+
         <div class="header-actions">
             <div class="menu-wrapper">
-                <button id="menuBtn" class="btn btn-outline" aria-expanded="false" aria-controls="menuPanel">☰ Menu</button>
-                <nav id="menuPanel" class="menu-panel" hidden aria-label="Menu principal">
+                <button id="menuBtn" class="btn btn-outline"
+                        aria-expanded="false" aria-controls="menuPanel">
+                    ☰ Menu
+                </button>
+
+                <nav id="menuPanel" class="menu-panel" hidden
+                     aria-label="Menu principal">
                     <a href="#inicio">⌂ &nbsp; Início</a>
                     <a href="#sobre">♡ &nbsp; Sobre a LoopElas</a>
                     <a href="#funciona">✦ &nbsp; Como funciona</a>
                     <a href="#diferencial">∞ &nbsp; Conexão Contínua</a>
+                    <a href="#conhecaLoopIA">✧ &nbsp; Conheça a Loop IA</a>
+
                     <div class="menu-divider"></div>
                     <span class="tiny">APARÊNCIA</span>
+
                     <div class="theme-controls">
-                        <button class="theme-btn" data-theme="dark">☾ Escuro</button>
-                        <button class="theme-btn" data-theme="light">☀ Claro</button>
+                        <button class="theme-btn" data-theme="dark">
+                            ☾ Escuro
+                        </button>
+                        <button class="theme-btn" data-theme="light">
+                            ☀ Claro
+                        </button>
                     </div>
                 </nav>
             </div>
-            <button class="btn btn-primary" data-enter="student">Explorar plataforma ↗</button>
         </div>
     </header>
 
     <main>
+        <!-- PÁGINA INICIAL -->
         <section id="inicio" class="hero container">
             <div>
                 <span class="eyebrow">LOOPELAS</span>
-                <h1>Você não está <span class="gradient-text">sozinha.</span></h1>
-                <p class="hero-lead">Uma conexão pode mudar toda a trajetória.</p>
-                <p class="lead">A LoopElas aproxima meninas e mulheres da tecnologia por meio de acolhimento, mentoria e uma rede que continua ao longo da jornada.</p>
+                <h1>
+                    Você não está
+                    <span class="gradient-text">sozinha.</span>
+                </h1>
+
+                <p class="hero-lead">
+                    Uma conexão pode mudar toda a trajetória.
+                </p>
+
+                <p class="lead">
+                    A LoopElas aproxima meninas e mulheres da tecnologia
+                    por meio de acolhimento, mentoria e uma rede
+                    que continua ao longo da jornada.
+                </p>
+
                 <div class="actions">
-                    <button class="btn btn-primary" data-enter="student">Sou estudante →</button>
-                    <button class="btn btn-outline" data-enter="mentor">Sou mentora ↗</button>
+                    <button class="btn btn-primary" data-enter="student">
+                        Sou estudante →
+                    </button>
+                    <button class="btn btn-outline" data-enter="mentor">
+                        Sou mentora ↗
+                    </button>
                 </div>
             </div>
-            <div class="hero-art"><img src="assets/img/loopelas-logo.png" alt="Logotipo oficial da LoopElas"></div>
+
+            <div class="hero-art">
+                <img src="assets/img/loopelas-logo.png"
+                     alt="Logotipo oficial da LoopElas">
+            </div>
         </section>
 
+        <!-- SOBRE -->
         <section id="sobre" class="section container">
             <div class="section-title">
                 <span class="eyebrow">SOBRE A LOOPELAS</span>
-                <h2>Tecnologia começa com oportunidade. <span class="gradient-text">E cresce com apoio.</span></h2>
-                <p>A LoopElas conecta estudantes e mentoras para incentivar o ingresso e a permanência de meninas e mulheres na tecnologia, do ensino médio à universidade.</p>
+                <h2>
+                    Tecnologia começa com oportunidade.
+                    <span class="gradient-text">E cresce com apoio.</span>
+                </h2>
+                <p>
+                    A LoopElas conecta estudantes e mentoras para
+                    incentivar o ingresso e a permanência de meninas
+                    e mulheres na tecnologia, do ensino médio à universidade.
+                </p>
             </div>
+
             <div class="photo-grid">
                 <article class="photo-card">
-                    <img src="assets/img/descoberta.jpg" alt="Meninas conhecendo tecnologia em um laboratório">
-                    <div><span class="eyebrow">01 • PRIMEIRO CONTATO</span><h3>Descoberta</h3><p>O primeiro contato com programação, profissões e novas possibilidades.</p></div>
+                    <img src="assets/img/descoberta.jpg"
+                         alt="Meninas conhecendo tecnologia em um laboratório">
+                    <div>
+                        <span class="eyebrow">01 • PRIMEIRO CONTATO</span>
+                        <h3>Descoberta</h3>
+                        <p>
+                            O primeiro contato com programação,
+                            profissões e novas possibilidades.
+                        </p>
+                    </div>
                 </article>
+
                 <article class="photo-card">
-                    <img src="assets/img/permanencia.jpg" alt="Universitárias estudando tecnologia juntas">
-                    <div><span class="eyebrow">02 • UNIVERSIDADE</span><h3>Permanência</h3><p>Troca de experiências, orientação e apoio para seguir na universidade.</p></div>
+                    <img src="assets/img/permanencia.jpg"
+                         alt="Universitárias estudando tecnologia juntas">
+                    <div>
+                        <span class="eyebrow">02 • UNIVERSIDADE</span>
+                        <h3>Permanência</h3>
+                        <p>
+                            Troca de experiências, orientação e apoio
+                            para seguir na universidade.
+                        </p>
+                    </div>
                 </article>
+
                 <article class="photo-card">
-                    <img src="assets/img/mentoria.jpg" alt="Mentora auxiliando uma estudante no computador">
-                    <div><span class="eyebrow">03 • APOIO</span><h3>Continuidade</h3><p>Uma rede que permanece mesmo quando a mentoria individual termina.</p></div>
+                    <img src="assets/img/mentoria.jpg"
+                         alt="Mentora auxiliando uma estudante no computador">
+                    <div>
+                        <span class="eyebrow">03 • APOIO</span>
+                        <h3>Continuidade</h3>
+                        <p>
+                            Uma rede que permanece mesmo quando
+                            a mentoria individual termina.
+                        </p>
+                    </div>
                 </article>
             </div>
         </section>
 
+        <!-- COMO FUNCIONA -->
         <section id="funciona" class="section section-soft">
             <div class="container">
-                <div class="section-title centered"><span class="eyebrow">COMO FUNCIONA</span><h2>Três passos. <span class="gradient-text">Muitas conexões.</span></h2></div>
+                <div class="section-title centered">
+                    <span class="eyebrow">COMO FUNCIONA</span>
+                    <h2>
+                        Três passos.
+                        <span class="gradient-text">Muitas conexões.</span>
+                    </h2>
+                </div>
+
                 <div class="steps-grid">
-                    <article class="step-card"><div class="step-icon">01 ✎</div><h3>Conte sua jornada</h3><p>Informe sua etapa de estudos, interesses e o que deseja aprender.</p></article>
-                    <article class="step-card"><div class="step-icon">02 ♡</div><h3>Encontre uma mentora</h3><p>Veja perfis de mulheres que podem compartilhar suas experiências.</p></article>
-                    <article class="step-card"><div class="step-icon">03 ∞</div><h3>Continue conectada</h3><p>Se a mentoria terminar, você pode encontrar uma nova conexão.</p></article>
+                    <article class="step-card">
+                        <div class="step-icon">01 ✎</div>
+                        <h3>Conte sua jornada</h3>
+                        <p>
+                            Informe sua etapa de estudos, interesses
+                            e o que deseja aprender.
+                        </p>
+                    </article>
+
+                    <article class="step-card">
+                        <div class="step-icon">02 ♡</div>
+                        <h3>Encontre uma mentora</h3>
+                        <p>
+                            Veja perfis de mulheres que podem
+                            compartilhar suas experiências.
+                        </p>
+                    </article>
+
+                    <article class="step-card">
+                        <div class="step-icon">03 ∞</div>
+                        <h3>Continue conectada</h3>
+                        <p>
+                            Se a mentoria terminar, você pode
+                            encontrar uma nova conexão.
+                        </p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section id="diferencial" class="section container difference">
-            <div><span class="eyebrow">NOSSO DIFERENCIAL</span>
-                <h2>Uma mentoria pode terminar. <span class="gradient-text">O apoio, não.</span></h2>
-                <p>A <strong>Conexão Contínua</strong> permite que a estudante permaneça vinculada à rede de apoio e encontre outra mentora quando o contato anterior se encerrar.</p>
-                <p>Queremos que toda mulher tenha um lugar para continuar sua trajetória na tecnologia.</p>
-                <button class="btn btn-primary" data-enter="student">Conhecer a plataforma →</button>
+        <!-- LOOP IA NO SITE PÚBLICO -->
+        <section id="conhecaLoopIA"
+                 class="section container loopia-landing">
+
+            <div class="loopia-landing-copy">
+          <span class="eyebrow">
+            ✧ APRESENTAMOS A LOOP IA
+          </span>
+
+                <h2>
+                    Seu contexto importa.
+                    <span class="gradient-text">
+              Sua próxima conexão também.
+            </span>
+                </h2>
+
+                <p>
+                    Conte o que deseja aprender, quais dificuldades
+                    encontra e em que etapa está. Nossa assistente
+                    demonstrativa organiza sugestões de mentoras
+                    com afinidades de área e disponibilidade.
+                </p>
+
+                <div class="loopia-landing-chips">
+                    <span>✦ Entende seus objetivos</span>
+                    <span>♡ Sugere conexões</span>
+                    <span>∞ Apoio contínuo</span>
+                </div>
+
+                <button class="btn btn-primary" data-enter="student">
+                    Experimentar a Loop IA →
+                </button>
+
+                <p class="loopia-footnote">
+                    Protótipo ilustrativo: recomendações por regras locais,
+                    sem IA generativa ou consulta a profissionais reais.
+                </p>
             </div>
-            <img src="assets/img/apoio-continuo.jpg" alt="Mulheres apoiando umas às outras na trajetória acadêmica">
+
+            <div class="loopia-landing-preview"
+                 aria-label="Exemplo de conversa com a Loop IA">
+
+                <div class="loopia-top">
+                    <span class="loopia-star">✧</span>
+                    <div>
+                        <strong>Loop IA</strong>
+                        <small>Assistente de mentoria • Demonstração</small>
+                    </div>
+                </div>
+
+                <div class="loopia-bubble bot">
+                    Oi! 💜 Em que fase da tecnologia você está
+                    e o que quer aprender?
+                </div>
+
+                <div class="loopia-bubble visitor">
+                    Estou começando Computação e quero aprender
+                    Python. Só tenho tempo à noite.
+                </div>
+
+                <div class="loopia-bubble bot">
+                    Vou priorizar profissionais com conhecimentos
+                    em Python e disponibilidade à noite.
+                </div>
+
+                <div class="loopia-preview-mentora">
+                    ♡ Match de mentoria
+                    <strong>Por objetivos + horários</strong>
+                    <span>Perfis fictícios para demonstração</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONEXÃO CONTÍNUA -->
+        <section id="diferencial"
+                 class="section container difference">
+
+            <div>
+                <span class="eyebrow">NOSSO DIFERENCIAL</span>
+
+                <h2>
+                    Uma mentoria pode terminar.
+                    <span class="gradient-text">O apoio, não.</span>
+                </h2>
+
+                <p>
+                    A <strong>Conexão Contínua</strong> permite
+                    que a estudante permaneça vinculada à rede
+                    de apoio e encontre outra mentora quando
+                    o contato anterior se encerrar.
+                </p>
+
+                <p>
+                    Queremos que toda mulher tenha um lugar
+                    para continuar sua trajetória na tecnologia.
+                </p>
+
+                <button class="btn btn-primary" data-enter="student">
+                    Conhecer a plataforma →
+                </button>
+            </div>
+
+            <img src="assets/img/apoio-continuo.jpg"
+                 alt="Mulheres apoiando umas às outras na trajetória acadêmica">
         </section>
     </main>
 
+    <!-- RODAPÉ -->
     <footer class="footer">
         <div class="container footer-content">
-            <div><img class="footer-logo" src="assets/img/loopelas-logo.png" alt="LoopElas com o infinito nas letras oo"><p>Conexões que continuam. Mulheres que avançam.</p></div>
-            <div><strong>Explore</strong><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#funciona">Como funciona</a><a href="#diferencial">Conexão Contínua</a></div>
-            <div><strong>Faça parte da rede</strong><p>Uma conexão pode mudar toda a trajetória.</p><button class="btn btn-outline" data-enter="student">Explorar o protótipo</button></div>
+            <div>
+                <img class="footer-logo"
+                     src="assets/img/loopelas-logo.png"
+                     alt="LoopElas">
+                <p>
+                    Conexões que continuam. Mulheres que avançam.
+                </p>
+            </div>
+
+            <div>
+                <strong>Explore</strong>
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#funciona">Como funciona</a>
+                <a href="#diferencial">Conexão Contínua</a>
+                <a href="#conhecaLoopIA">Loop IA</a>
+            </div>
+
+            <div>
+                <strong>Faça parte da rede</strong>
+                <p>Uma conexão pode mudar toda a trajetória.</p>
+                <button class="btn btn-outline" data-enter="student">
+                    Explorar o protótipo
+                </button>
+            </div>
         </div>
-        <p class="copyright">© 2026 LoopElas • Protótipo demonstrativo com dados fictícios.</p>
+
+        <p class="copyright">
+            © 2026 LoopElas • Protótipo demonstrativo com dados fictícios.
+        </p>
     </footer>
 </div>
 
-<!-- PLATAFORMA DEMONSTRATIVA (SEM BACKEND) -->
+<!-- PLATAFORMA DEMONSTRATIVA -->
 <div id="app" hidden>
     <div class="app-layout">
+
+        <!-- MENU LATERAL -->
         <aside class="sidebar" id="sidebar">
-            <img class="sidebar-logo" src="assets/img/loopelas-logo.png" alt="LoopElas">
+            <img class="sidebar-logo"
+                 src="assets/img/loopelas-logo.png"
+                 alt="LoopElas">
+
             <span class="eyebrow">SEU ESPAÇO</span>
+
             <nav class="sidebar-nav">
-                <button class="nav-item active" data-screen="dashboard">⌂ &nbsp; Minha jornada</button>
-                <button class="nav-item" data-screen="mentors">♡ &nbsp; Encontrar mentoras</button>
-                <button class="nav-item" data-screen="connection">∞ &nbsp; Conexão Contínua</button>
-                <button class="nav-item" data-screen="mentorPanel">✦ &nbsp; Área da mentora</button>
+                <button class="nav-item active" data-screen="dashboard">
+                    ⌂ &nbsp; Minha jornada
+                </button>
+
+                <button class="nav-item" data-screen="loopia">
+                    ✧ &nbsp; Minha Loop IA
+                </button>
+
+                <button class="nav-item" data-screen="mentors">
+                    ♡ &nbsp; Encontrar mentoras
+                </button>
+
+                <button class="nav-item" data-screen="connection">
+                    ∞ &nbsp; Conexão Contínua
+                </button>
+
+                <button class="nav-item" data-screen="mentorPanel">
+                    ✦ &nbsp; Área da mentora
+                </button>
             </nav>
-            <p class="sidebar-note">Protótipo ilustrativo • Sem login real</p>
-            <button class="btn btn-outline" id="restartBtn">↻ Reiniciar demo</button>
+
+            <p class="sidebar-note">
+                Protótipo ilustrativo • Sem login real
+            </p>
+
+            <button class="btn btn-outline" id="restartBtn">
+                ↻ Reiniciar demo
+            </button>
         </aside>
+
         <div class="app-area">
             <header class="app-topbar">
-                <button id="sidebarBtn" class="icon-btn" aria-label="Abrir menu">☰</button>
+                <button id="sidebarBtn" class="icon-btn"
+                        aria-label="Abrir menu">☰</button>
+
                 <strong id="screenName">Minha jornada</strong>
-                <div class="app-topbar-actions"><button id="themeToggle" class="btn btn-outline btn-small">☾ Tema</button><button id="returnBtn" class="btn btn-outline btn-small">← Site inicial</button></div>
+
+                <div class="app-topbar-actions">
+                    <button id="themeToggle"
+                            class="btn btn-outline btn-small">
+                        ☾ Tema
+                    </button>
+                    <button id="returnBtn"
+                            class="btn btn-outline btn-small">
+                        ← Site inicial
+                    </button>
+                </div>
             </header>
+
             <main class="app-content">
-                <div class="demo-notice">✦ Demonstração com personagens e informações fictícias. Não há IA, cadastro real ou banco de dados.</div>
+                <div class="demo-notice">
+                    ✦ Protótipo demonstrativo: perfis fictícios,
+                    sem login, API de IA ou banco de dados.
+                    A Loop IA simula recomendações por regras
+                    e palavras-chave.
+                </div>
+
+                <!-- PAINEL DA ESTUDANTE -->
                 <section id="dashboard" class="app-screen">
-                    <span class="eyebrow">MINHA JORNADA</span><h1>Olá, Ana! 💜</h1><p>Seu próximo passo na tecnologia começa com uma conexão.</p>
-                    <div class="two-cols">
-                        <article class="card"><span class="eyebrow">PERFIL DEMONSTRATIVO</span><h3>Ana Oliveira</h3><p>Ciência da Computação • 1º período</p>
-                            <label for="interest">O que você quer aprender?</label>
-                            <select id="interest"><option value="programacao">Programação</option><option value="dados">Dados e Power BI</option><option value="design">Design e UX</option></select>
-                        </article>
-                        <article class="card"><span class="eyebrow">SUGESTÃO DE MENTORA</span><h3 id="recommendedName">Luiza Mendes</h3><p id="recommendedArea">Programação e lógica</p><p>Experiências e interesses em comum.</p><button id="recommendBtn" class="btn btn-primary">Conhecer mentora →</button></article>
-                    </div>
-                    <article class="card mentor-summary"><div class="title-line"><div><span class="eyebrow">ACOMPANHAMENTO</span><h2>Sua mentora</h2></div><span id="summaryBadge" class="status">Sem conexão</span></div>
-                        <div class="summary-grid"><div><small>Nome</small><strong id="summaryName">—</strong></div><div><small>Área</small><strong id="summaryArea">—</strong></div><div><small>Experiência</small><strong id="summaryLevel">—</strong></div><div><small>Situação</small><strong id="summaryStatus">Aguardando</strong></div></div>
-                        <button id="summaryBtn" class="btn btn-outline">Encontrar mentoras →</button>
+                    <span class="eyebrow">MINHA JORNADA</span>
+                    <h1>Olá, Ana! 💜</h1>
+
+                    <p>
+                        Seu próximo passo na tecnologia começa
+                        com uma conexão.
+                    </p>
+
+                    <article class="card loopia-dashboard"
+                             aria-labelledby="loopiaHomeTitle">
+
+                        <div class="loopia-dashboard-head">
+                            <span class="loopia-star">✧</span>
+
+                            <div>
+                  <span class="eyebrow">
+                    SUA ASSISTENTE DE MENTORIA
+                  </span>
+
+                                <h2 id="loopiaHomeTitle">
+                                    O que você gostaria de aprender hoje?
+                                </h2>
+
+                                <p>
+                                    Conte seu momento atual e deixe a Loop IA
+                                    demonstrar como encontraria mentoras compatíveis.
+                                </p>
+                            </div>
+                        </div>
+
+                        <label for="loopiaQuickText">
+                            Minha jornada e o que preciso
+                        </label>
+
+                        <textarea id="loopiaQuickText" rows="3"
+                                  maxlength="1200"
+                                  placeholder="Ex.: Estou no 2º período de Computação, quero aprender Python e IA e tenho disponibilidade à noite."></textarea>
+
+                        <div class="loopia-dashboard-actions">
+                <span class="loopia-hint">
+                  Demonstração com perfis fictícios
+                </span>
+
+                            <button class="btn btn-primary"
+                                    type="button" id="loopiaQuickBtn">
+                                ✧ Encontrar mentoras com a Loop IA →
+                            </button>
+                        </div>
                     </article>
-                    <div class="encouragement"><strong>Você não precisa percorrer esse caminho sozinha.</strong><p>Na LoopElas, uma conversa pode abrir novas possibilidades.</p></div>
+
+                    <div class="two-cols">
+                        <article class="card">
+                <span class="eyebrow">
+                  PERFIL DEMONSTRATIVO
+                </span>
+                            <h3>Ana Oliveira</h3>
+                            <p>Ciência da Computação • 1º período</p>
+
+                            <label for="interest">
+                                O que você quer aprender?
+                            </label>
+
+                            <select id="interest">
+                                <option value="programacao">
+                                    Programação
+                                </option>
+                                <option value="dados">
+                                    Dados e Power BI
+                                </option>
+                                <option value="design">
+                                    Design e UX
+                                </option>
+                            </select>
+                        </article>
+
+                        <article class="card">
+                <span class="eyebrow">
+                  SUGESTÃO DE MENTORA
+                </span>
+
+                            <h3 id="recommendedName">
+                                Luiza Mendes
+                            </h3>
+                            <p id="recommendedArea">
+                                Programação e lógica
+                            </p>
+                            <p>Experiências e interesses em comum.</p>
+
+                            <button id="recommendBtn"
+                                    class="btn btn-primary">
+                                Conhecer mentora →
+                            </button>
+                        </article>
+                    </div>
+
+                    <article class="card mentor-summary">
+                        <div class="title-line">
+                            <div>
+                  <span class="eyebrow">
+                    ACOMPANHAMENTO
+                  </span>
+                                <h2>Sua mentora</h2>
+                            </div>
+
+                            <span id="summaryBadge" class="status">
+                  Sem conexão
+                </span>
+                        </div>
+
+                        <div class="summary-grid">
+                            <div>
+                                <small>Nome</small>
+                                <strong id="summaryName">—</strong>
+                            </div>
+                            <div>
+                                <small>Área</small>
+                                <strong id="summaryArea">—</strong>
+                            </div>
+                            <div>
+                                <small>Experiência</small>
+                                <strong id="summaryLevel">—</strong>
+                            </div>
+                            <div>
+                                <small>Situação</small>
+                                <strong id="summaryStatus">
+                                    Aguardando
+                                </strong>
+                            </div>
+                        </div>
+
+                        <button id="summaryBtn"
+                                class="btn btn-outline">
+                            Encontrar mentoras →
+                        </button>
+                    </article>
+
+                    <div class="encouragement">
+                        <strong>
+                            Você não precisa percorrer esse caminho sozinha.
+                        </strong>
+                        <p>
+                            Na LoopElas, uma conversa pode abrir
+                            novas possibilidades.
+                        </p>
+                    </div>
                 </section>
 
+                <!-- LOOP IA — APENAS CONVERSA -->
+                <section id="loopia" class="app-screen" hidden>
+            <span class="eyebrow">
+              ✧ LOOP IA • PROTÓTIPO INTERATIVO
+            </span>
+
+                    <h1>Vamos encontrar sua próxima conexão?</h1>
+
+                    <p>
+                        Explique seu contexto com suas palavras.
+                        A Loop IA demonstra como poderia encontrar
+                        mentoras compatíveis com seus objetivos.
+                    </p>
+
+                    <div class="loopia-workspace">
+                        <div class="card loopia-conversation">
+
+                            <div class="loopia-top">
+                                <span class="loopia-star">✧</span>
+                                <div>
+                                    <strong>Conversa com a Loop IA</strong>
+                                    <small>Sua assistente de mentoria</small>
+                                </div>
+                            </div>
+
+                            <div id="loopiaMessages"
+                                 class="loopia-messages"
+                                 role="log"
+                                 aria-live="polite"
+                                 aria-relevant="additions"
+                                 aria-label="Conversa com a Loop IA">
+
+                                <div class="loopia-message bot">
+                                    Oi! 💜 Me conte o que você quer aprender,
+                                    em que etapa da sua jornada está e quando
+                                    pode receber mentoria. Por exemplo:
+                                    “Estou no primeiro período, tenho dificuldade
+                                    em Python e posso à noite”.
+                                </div>
+                            </div>
+
+                            <form id="loopiaForm" class="loopia-form">
+                                <label for="loopiaContext">
+                                    Conte sua situação atual e o que deseja aprender
+                                </label>
+
+                                <textarea
+                                        id="loopiaContext"
+                                        name="contexto"
+                                        rows="4"
+                                        required
+                                        maxlength="1200"
+                                        placeholder="Estou no 2º período de Computação. Quero aprender Python e Inteligência Artificial, e só tenho horário à noite..."
+                                ></textarea>
+
+                                <button type="submit"
+                                        class="btn btn-primary">
+                                    ✧ Enviar mensagem
+                                </button>
+
+                                <p class="loopia-hint">
+                                    Não insira informações sensíveis.
+                                    O texto é processado apenas no navegador
+                                    nesta demonstração.
+                                </p>
+                            </form>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ENCONTRAR MENTORAS -->
                 <section id="mentors" class="app-screen" hidden>
-                    <span class="eyebrow">MENTORIA • DEMONSTRAÇÃO</span><h1>Encontre uma mentora.</h1><p>Escolha um perfil e simule uma solicitação. As sugestões são fictícias.</p>
+            <span class="eyebrow">
+              MENTORIA • DEMONSTRAÇÃO
+            </span>
+                    <h1>Encontre uma mentora.</h1>
+
+                    <p>
+                        Escolha um perfil e simule uma solicitação.
+                        As sugestões são fictícias.
+                    </p>
+
                     <div class="mentor-grid" id="mentorGrid"></div>
                 </section>
 
+                <!-- CONEXÃO CONTÍNUA -->
                 <section id="connection" class="app-screen" hidden>
-                    <span class="eyebrow">CONEXÃO CONTÍNUA</span><h1>O apoio não termina aqui.</h1><p>Mesmo se uma mentoria acabar, você pode continuar conectada.</p>
-                    <article class="card"><span class="eyebrow">SUA CONEXÃO</span><h2 id="connectionTitle">Sua rede está disponível</h2><p id="connectionText">Escolha uma mentora para começar.</p><div class="actions" id="connectionButtons"></div></article>
-                    <article class="card"><span class="eyebrow">CHECK-IN DEMONSTRATIVO</span><h3>Como está sua jornada?</h3><div class="checkin-actions"><button data-checkin="Estou indo bem">Estou indo bem!</button><button data-checkin="Preciso de apoio nos estudos">Preciso de ajuda</button><button data-checkin="Quero uma nova mentora">Quero outra mentora</button></div><p id="checkinMessage">Escolha uma opção para ver como a plataforma responderia.</p></article>
+                    <span class="eyebrow">CONEXÃO CONTÍNUA</span>
+                    <h1>O apoio não termina aqui.</h1>
+
+                    <p>
+                        Mesmo se uma mentoria acabar,
+                        você pode continuar conectada.
+                    </p>
+
+                    <article class="card">
+                        <span class="eyebrow">SUA CONEXÃO</span>
+                        <h2 id="connectionTitle">
+                            Sua rede está disponível
+                        </h2>
+                        <p id="connectionText">
+                            Escolha uma mentora para começar.
+                        </p>
+                        <div class="actions" id="connectionButtons"></div>
+                    </article>
+
+                    <article class="card">
+              <span class="eyebrow">
+                CHECK-IN DEMONSTRATIVO
+              </span>
+                        <h3>Como está sua jornada?</h3>
+
+                        <div class="checkin-actions">
+                            <button data-checkin="Estou indo bem">
+                                Estou indo bem!
+                            </button>
+                            <button data-checkin="Preciso de apoio nos estudos">
+                                Preciso de ajuda
+                            </button>
+                            <button data-checkin="Quero uma nova mentora">
+                                Quero outra mentora
+                            </button>
+                        </div>
+
+                        <p id="checkinMessage">
+                            Escolha uma opção para ver como
+                            a plataforma responderia.
+                        </p>
+                    </article>
                 </section>
 
+                <!-- ÁREA DA MENTORA -->
                 <section id="mentorPanel" class="app-screen" hidden>
-                    <span class="eyebrow">VISÃO DA MENTORA</span><h1>Mulheres apoiando mulheres.</h1><p>Aqui você pode simular o aceite de uma solicitação de mentoria.</p>
-                    <article class="card"><h2>Solicitações recebidas</h2><div id="mentorRequest">Nenhuma solicitação pendente no momento.</div></article>
+                    <span class="eyebrow">VISÃO DA MENTORA</span>
+                    <h1>Mulheres apoiando mulheres.</h1>
+
+                    <p>
+                        Aqui você pode simular o aceite
+                        de uma solicitação de mentoria.
+                    </p>
+
+                    <article class="card">
+                        <h2>Solicitações recebidas</h2>
+                        <div id="mentorRequest">
+                            Nenhuma solicitação pendente no momento.
+                        </div>
+                    </article>
                 </section>
             </main>
         </div>
